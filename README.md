@@ -53,9 +53,10 @@ O sistema permite listar produtos cadastrados, adicionar novos produtos, consult
 ![print 1](docs/print_site1.png)
 ![print 2](docs/print_site2.png)
 ![print 3](docs/print_site3.png)
+![print 4](docs/print_site4.png)
 
 ### Área administrativa
-![print 4](docs/print_site4.png)
+![print 5](docs/print_site5.png)
 
 ## Rotas da API
 
