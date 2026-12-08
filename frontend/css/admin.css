@@ -111,12 +111,39 @@ input:not([type="radio"]):not([type="checkbox"]), select, textarea{
     main {
         padding: 20px;
     }
+    .header-brand {
+    flex-direction: column;
+    gap: 5px;
+}
 
-    .header {
-        flex-direction: column;
-        gap: 15px;
-        text-align: center;
-    }
+.header-brand h1 {
+    font-size: 1.5em;
+}
+}
+.header {
+    background-color: #2B2C27;
+    color: #339A89;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-brand h1 {
+    font-size: 2em;
+}
+
+.logo {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
 
     .header nav ul {
         flex-wrap: wrap;

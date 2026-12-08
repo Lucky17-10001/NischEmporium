@@ -25,10 +25,22 @@ body{
     justify-content: space-between;
     align-items: center;
 }
-.header h1{
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+.header-brand h1 {
     color: var(--text-main-color);
     font-size: 2em;
-    margin-bottom: 0px;
+    margin-bottom: 0;
 }
 header ul{
     list-style: none;
@@ -177,7 +189,7 @@ p{
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
     gap: 20px;
 }
-/* Tablets */
+
 @media (max-width: 768px) {
     main {
         padding: 20px;
@@ -202,9 +214,21 @@ p{
     #inicio h2 {
         font-size: 1.7em;
     }
+    .header-brand {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .logo {
+        width: 65px;
+        height: 65px;
+    }
+
+    .header-brand h1 {
+        font-size: 1.6em;
+    }
 }
 
-/* Mobile phones */
 @media (max-width: 480px) {
     main {
         padding: 14px;
