@@ -45,7 +45,17 @@ O sistema permite listar produtos cadastrados, adicionar novos produtos, consult
 6. A API estará disponível em:
    `http://localhost:3000`
 
-7. Abra o arquivo `site/index.html` no navegador para acessar a loja.
+7. Abra o arquivo `frontend/index.html` no navegador para acessar a loja.
+
+## Prints do site
+
+### Site principal
+![print 1](docs/print_site1.png)
+![print 2](docs/print_site2.png)
+![print 3](docs/print_site3.png)
+
+### Área administrativa
+![print 4](docs/print_site4.png)
 
 ## Rotas da API
 
