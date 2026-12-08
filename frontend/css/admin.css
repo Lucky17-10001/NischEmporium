@@ -1,125 +1,15 @@
-*{
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
-body{
+
+body {
     font-family: Poppins, sans-serif;
     background-color: #131615;
     color: #FFFAFC;
 }
-.header{
-    background-color: #2B2C27;
-    color: #339A89;
-    padding: 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-.header nav a{
-    text-decoration: none;
-    color: #FFFAFC;
-    transition: color 0.3s ease;
-}
-.header nav ul{
-    list-style: none;
-    display: flex;
-    gap: 20px;
-}
-.header nav a:hover{
-    color: #7EE3D1;
-}
-main{
-    padding: 30px;
-}
-#gerenciar-produto h2{
-    font-size: 1.5em;
-    color: #339A89;
-    margin-bottom: 30px;
-}
-#abrir-dialog{
-    background-color: #339A89;
-    color: #FFFAFC;
-    border: none;
-    padding: 10px 20px;
-    cursor: pointer;
-    font-size: 1em;
-    border-radius: 5px;
-    transition: background-color 0.3s ease, color 0.3s ease;
-}
-#abrir-dialog:hover{
-    background-color: #7EE3D1;
-    color: #131615;
-}
-#dialog-produto{
-    width: 90%;
-    max-width: 600px;
-    max-height: 85vh;
-    overflow-y: auto;
-    margin: auto;
-    background-color: #2B2C27;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    z-index: 1000;
-}
-.form-grid{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-}
-.campo{
-    display: flex;
-    flex-direction: column;
-    margin-bottom: 15px;
-}
-input:not([type="radio"]):not([type="checkbox"]):focus, select:focus, textarea:focus{
-    outline: none;
-    border-color: #7EE3D1;
-}
-input:not([type="radio"]):not([type="checkbox"]), select, textarea{
-    padding: 10px;
-    border: 1px solid #339A89;
-    border-radius: 5px;
-    background-color: #131615;
-    color: #FFFAFC;
-}
-.campo label{
-    margin-bottom: 5px;
-    font-weight: 500;
-    color: #FFFAFC;
-}
-#dialog-produto h2{
-    color: #339A89;
-    font-size: 1.4em;
-    margin-bottom: 20px;
-}
-.opcoes-condicao{
-    display: flex;
-    gap: 10px;
-    align-items: center;
-}
-.opcoes-condicao label{
-    margin-bottom: 0;
-}
-.imagem-produto {
-    width: 60px;
-    height: 60px;
-    object-fit: contain;
-}
-@media (max-width: 768px) {
-    main {
-        padding: 20px;
-    }
-    .header-brand {
-    flex-direction: column;
-    gap: 5px;
-}
 
-.header-brand h1 {
-    font-size: 1.5em;
-}
-}
 .header {
     background-color: #2B2C27;
     color: #339A89;
@@ -127,6 +17,22 @@ input:not([type="radio"]):not([type="checkbox"]), select, textarea{
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+.header nav a {
+    text-decoration: none;
+    color: #FFFAFC;
+    transition: color 0.3s ease;
+}
+
+.header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.header nav a:hover {
+    color: #7EE3D1;
 }
 
 .header-brand {
@@ -145,6 +51,133 @@ input:not([type="radio"]):not([type="checkbox"]), select, textarea{
     object-fit: contain;
 }
 
+main {
+    padding: 30px;
+}
+
+#gerenciar-produto h2 {
+    font-size: 1.5em;
+    color: #339A89;
+    margin-bottom: 30px;
+}
+
+#abrir-dialog {
+    background-color: #339A89;
+    color: #FFFAFC;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1em;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#abrir-dialog:hover {
+    background-color: #7EE3D1;
+    color: #131615;
+}
+
+#dialog-produto {
+    width: 90%;
+    max-width: 600px;
+    max-height: 85vh;
+    overflow-y: auto;
+    margin: auto;
+    background-color: #2B2C27;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+input:not([type="radio"]):not([type="checkbox"]):focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #7EE3D1;
+}
+
+input:not([type="radio"]):not([type="checkbox"]),
+select,
+textarea {
+    padding: 10px;
+    border: 1px solid #339A89;
+    border-radius: 5px;
+    background-color: #131615;
+    color: #FFFAFC;
+}
+
+.campo label {
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #FFFAFC;
+}
+
+#dialog-produto h2 {
+    color: #339A89;
+    font-size: 1.4em;
+    margin-bottom: 20px;
+}
+
+.opcoes-condicao {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.opcoes-condicao label {
+    margin-bottom: 0;
+}
+
+.imagem-produto {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.tabela-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+@media (max-width: 768px) {
+    main {
+        padding: 20px;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .header-brand {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .header-brand h1 {
+        font-size: 1.5em;
+    }
+
     .header nav ul {
         flex-wrap: wrap;
         justify-content: center;
@@ -155,50 +188,4 @@ input:not([type="radio"]):not([type="checkbox"]), select, textarea{
         grid-template-columns: 1fr;
         gap: 10px;
     }
-}
-@media (max-width: 480px) {
-    main {
-        padding: 14px;
-    }
-
-    .header h1 {
-        font-size: 1.5em;
-    }
-
-    #gerenciar-produto h2 {
-        font-size: 1.3em;
-    }
-
-    #dialog-produto {
-        width: 95%;
-        max-height: 90vh;
-        padding: 15px;
-    }
-
-    #dialog-produto h2 {
-        font-size: 1.2em;
-    }
-
-    .imagem-produto {
-        width: 45px;
-        height: 45px;
-    }
-
-    table {
-        font-size: 0.85em;
-    }
-
-    th, td {
-        padding: 8px;
-    }
-}
-.tabela-container {
-    width: 100%;
-    overflow-x: auto;
-}
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-    min-width: 600px;
 }
