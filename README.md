@@ -1,4 +1,4 @@
-# GeekStore – Loja Virtual de Produtos Geek
+# NischEmporium – Loja Virtual de Produtos Geek
 
 ## Descrição
 
